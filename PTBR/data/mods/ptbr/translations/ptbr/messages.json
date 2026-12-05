@@ -1148,7 +1148,8 @@
     "Círculo",
     "Lados",
     "Quadrado",
-    "Anel"
+    "Anel",
+    "Anel Quadrado"
   ],
   "biomes": [
     {
@@ -2280,7 +2281,7 @@
       "id": 24
     },
     {
-      "format": "::related_entity encontrou ::name.",
+      "format": "::related_entity passa a possuir ::name.",
       "id": 25
     },
     {
@@ -2338,6 +2339,10 @@
     {
       "format": "O casamento entre ::name e ::related_entity terminou.",
       "id": 43
+    },
+    {
+      "format": "::name se tornou uma lenda nas mãos de ::related_entity.",
+      "id": 44
     }
   ],
   "hit_location": [
@@ -14323,6 +14328,146 @@
       ],
       "format": "Ausente",
       "id": 1159
+    },
+    {
+      "color": [
+        188,
+        54,
+        54,
+        255
+      ],
+      "format": "Você não pode comprar um terreno em ruínas.",
+      "id": 1160
+    },
+    {
+      "color": [
+        130,
+        163,
+        175,
+        255
+      ],
+      "format": "Você conhece esta pessoa.",
+      "id": 1161
+    },
+    {
+      "color": [
+        83,
+        79,
+        93,
+        255
+      ],
+      "format": "Ordenar por nível de habilidade",
+      "id": 1162
+    },
+    {
+      "color": [
+        83,
+        79,
+        93,
+        255
+      ],
+      "format": "Para alternar este efeito, pressione ::key",
+      "id": 1163
+    },
+    {
+      "color": [
+        83,
+        79,
+        93,
+        255
+      ],
+      "format": "botão direito do mouse",
+      "id": 1164
+    },
+    {
+      "color": [
+        83,
+        79,
+        93,
+        255
+      ],
+      "format": "Y",
+      "id": 1165
+    },
+    {
+      "color": [
+        232,
+        192,
+        104,
+        255
+      ],
+      "format": "Valor-base do artefato: {}",
+      "id": 1166
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "{} se tornou um artefato famoso após ser usado para matar {}.",
+      "id": 1167
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "{} se tornou um artefato famoso depois que {} voltou de um local impossível.",
+      "id": 1168
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "{} se tornou um artefato famoso após ser usado para matar {}, levando à queda de sua fortaleza.",
+      "id": 1169
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "{} se tornou um artefato famoso quando {} atingiu o auge do seu ofício.",
+      "id": 1170
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "Este item está perdido em algum lugar do mundo.",
+      "id": 1171
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "Quem possuía {} morreu, e o paradeiro do artefato é desconhecido.",
+      "id": 1172
+    },
+    {
+      "color": [
+        200,
+        200,
+        200,
+        255
+      ],
+      "format": "{} roubou {} de {}.",
+      "id": 1173
     }
   ],
   "milestone_steps": [
@@ -15154,6 +15299,26 @@
       "description": "O custo em ouro do treinamento de potencial é multiplicado por ::value.",
       "id": 152,
       "name": "Custo de Treinamento"
+    },
+    {
+      "description": "::value também afeta todos os membros do seu grupo.",
+      "id": 153,
+      "name": "Habilidade Afeta o Grupo"
+    },
+    {
+      "description": "Aumenta o dano ::value em ::secondary_value%.",
+      "id": 154,
+      "name": "Bônus Percentual por Tipo de Dano"
+    },
+    {
+      "description": "Assentamentos normalmente hostis a você passam a tratá-lo com neutralidade. Os neutros passam a tratá-lo com hostilidade.",
+      "id": 155,
+      "name": "Inversão Moral"
+    },
+    {
+      "description": "A velhice não reduz a força, a resistência, a destreza nem a fertilidade.",
+      "id": 156,
+      "name": "Imune ao Envelhecimento"
     }
   ],
   "precipitations": [

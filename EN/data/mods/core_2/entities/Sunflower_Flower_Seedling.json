@@ -1,0 +1,70 @@
+{
+	"category_id": 5,
+	"components": [
+		"craftable",
+		"glyph",
+		"minimap_pixel",
+		"name",
+		"position_2d",
+		"random_resource"
+	],
+	"craftable": {
+		"backgrounds": [
+			"3068"
+		],
+		"biomes": [
+			6,
+			7,
+			8
+		],
+		"magic_slots": 0,
+		"resources": [
+			{
+				"amount": 1,
+				"id": "core_2_Sunflower_Seeds"
+			}
+		],
+		"time": 20,
+		"tools": []
+	},
+	"description": "Fragile and thin.",
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 3556
+			}
+		],
+		"random_frame_start": false
+	},
+	"id": "core_2_Sunflower_Seedling",
+	"minimap_pixel": [
+		237,
+		145,
+		33
+	],
+	"name": "Sunflower Seedling",
+	"random_resource": {
+		"delay_spawn": true,
+		"entity": [
+			"3110"
+		],
+		"max_amount": 1,
+		"max_distance": 0,
+		"min_amount": 1,
+		"min_distance": 0,
+		"multiply_same": false,
+		"respawn_rate": 36000.0,
+		"spawn_at": [
+			"core_2_Sunflower_Seedling"
+		],
+		"spawn_chance": 100.0,
+		"spawn_multiply": 0.0,
+		"spawn_rolls": 1
+	}
+}

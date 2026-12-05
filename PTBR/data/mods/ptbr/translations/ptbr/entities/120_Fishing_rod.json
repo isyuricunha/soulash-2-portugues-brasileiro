@@ -12,6 +12,8 @@
     "weight"
   ],
   "craftable": {
+    "backgrounds": [],
+    "biomes": [],
     "magic_slots": 0,
     "resource_types": [
       {
@@ -19,7 +21,6 @@
         "id": 3
       }
     ],
-    "resources": null,
     "time": 30,
     "tools": []
   },
@@ -56,10 +57,11 @@
       "quality": 100
     }
   ],
-  "value": 600,
+  "value": 1000,
   "weapon": {
     "attack_animation": "106",
     "attack_speed": 0.800000011920929,
+    "critical_hit": 0.0,
     "damage": [
       {
         "dmg_max": 1,

@@ -59,6 +59,18 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/baking.ogg",
+        "tilesheet": "crafting_baking"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/cooking.ogg",
+        "tilesheet": "crafting_cooking"
+      }
+    ],
     "description": "Agricultura é a arte de cultivar lavouras, criar gado e usar esses recursos para fazer comidas saborosas, às vezes com qualidades surpreendentes. É a maneira mais fácil de garantir que você sempre estará saciado.\n\nVocê pode treinar esta habilidade plantando lavouras, preparando pratos saborosos, colhendo, debulhando, ordenhando vacas ou cabras e tosquiando ovelhas.",
     "exp_sources": [
       {
@@ -144,6 +156,18 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 120,
+        "sound": "assets/sfx/crafting/alchemy.ogg",
+        "tilesheet": "crafting_alchemy"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/alchemy2.ogg",
+        "tilesheet": "crafting_alchemy2"
+      }
+    ],
     "description": "Alquimistas são pessoas que misturam ingredientes aparentemente aleatórios e obtêm resultados surpreendentes. Combinando medidas precisas de componentes naturais com processos arcanos, o alquimista pode transmutar matérias-primas em substâncias com propriedades únicas. Frequentemente explosivas.\n\nVocê pode treinar esta habilidade extraindo recursos de cadáveres, ou fabricando e recuperando produtos de Alquimia.",
     "difficulty": 2,
     "exp_sources": [
@@ -219,6 +243,18 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/armorsmith.ogg",
+        "tilesheet": "crafting_armorsmith"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/armorsmith2.ogg",
+        "tilesheet": "crafting_armorsmith2"
+      }
+    ],
     "description": "A Armorearia é a capacidade de dobrar metal em peças de proteção invulneráveis e deslumbrantes. Enquanto estiver perto de uma forja abrasadora, você fará peças de armadura e escudos como o mundo nunca viu antes. Uma mão principal mais forte vem como um bônus generoso.\n\nVocê pode treinar esta habilidade fabricando, aprimorando ou recuperando peças de armadura.",
     "exp_sources": [
       {
@@ -516,6 +552,23 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/carpentry.ogg",
+        "tilesheet": "crafting_carpentry"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/carpentry2.ogg",
+        "tilesheet": "crafting_carpentry2"
+      },
+      {
+        "frame_ms": 70,
+        "sound": "assets/sfx/crafting/carpentry3.ogg",
+        "tilesheet": "crafting_carpentry3"
+      }
+    ],
     "description": "A carpintaria é o ofício de transformar grandes pedaços de madeira em menores e pregá-los juntos para criar valor duradouro na forma de móveis, arcos, escudos ou construções de madeira.\n\nVocê pode treinar esta habilidade criando, aprimorando ou recuperando equipamentos de madeira e construindo estruturas de madeira.",
     "exp_sources": [
       {
@@ -580,6 +633,18 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/construction.ogg",
+        "tilesheet": "crafting_construction"
+      },
+      {
+        "frame_ms": 150,
+        "sound": "assets/sfx/crafting/construction3.ogg",
+        "tilesheet": "crafting_construction3"
+      }
+    ],
     "description": "A construção permite a criação de estruturas de pedra e metal no mundo. É um caminho para aqueles que desejam deixar um legado que permanecerá por muitas gerações.\n\nVocê pode treinar esta habilidade reivindicando uma região e construindo estruturas.",
     "exp_sources": [
       {
@@ -813,6 +878,23 @@
     "weapon_type": 5
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/imbuing.ogg",
+        "tilesheet": "crafting_imbuing"
+      },
+      {
+        "frame_ms": 60,
+        "sound": "assets/sfx/crafting/imbuing2.ogg",
+        "tilesheet": "crafting_imbuing2"
+      },
+      {
+        "frame_ms": 50,
+        "sound": "assets/sfx/crafting/imbuing3.ogg",
+        "tilesheet": "crafting_imbuing3"
+      }
+    ],
     "description": "Esta habilidade mística entrelaça a arte da joalheria com o ofício arcano de preparar ingredientes mágicos. Mestres desta habilidade possuem um profundo entendimento tanto das propriedades físicas quanto metafísicas dos materiais, permitindo-lhes infundir suas criações com encantamentos que variam de realçar a beleza a conceder amuletos protetores.\n\nVocê pode treinar esta habilidade fabricando, aprimorando ou recuperando algumas joias e ingredientes mágicos.",
     "exp_sources": [
       {
@@ -907,6 +989,18 @@
     ]
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/tailoring.ogg",
+        "tilesheet": "crafting_leatherworking"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/leatherworking2.ogg",
+        "tilesheet": "crafting_leatherworking2"
+      }
+    ],
     "description": "O Curtume utiliza peles e couros de criaturas mortas para criar camadas extras de proteção contra condições climáticas ou danos físicos, como roupas ou armaduras. Embora o metal ofereça melhor defesa, o couro é mais barato e não reduz os reflexos, tornando-o ideal para personagens ágeis.\n\nVocê pode treinar esta habilidade criando, melhorando ou recuperando peças de armadura.",
     "exp_sources": [
       {
@@ -1377,6 +1471,18 @@
     "weapon_type": 1
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/tailoring.ogg",
+        "tilesheet": "crafting_tailoring"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/tailoring2.ogg",
+        "tilesheet": "crafting_tailoring2"
+      }
+    ],
     "description": "A alfaiataria é o ofício de fazer roupas a partir de fibras naturais. Sejam elegantes, assustadoras ou engraçadas, você também pode virar enfeite para um novo chapéu. A maioria das roupas oferece proteção física limitada ou nenhuma, mas são leves e não restringem o movimento.\n\nVocê pode treinar esta habilidade criando, melhorando ou recuperando roupas.",
     "exp_sources": [
       {
@@ -1520,6 +1626,23 @@
     "weapon_type": 3
   },
   {
+    "crafting_animations": [
+      {
+        "frame_ms": 70,
+        "sound": "assets/sfx/crafting/weaponsmith.ogg",
+        "tilesheet": "crafting_weaponsmith"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/weaponsmith2.ogg",
+        "tilesheet": "crafting_weaponsmith2"
+      },
+      {
+        "frame_ms": 100,
+        "sound": "assets/sfx/crafting/weaponsmith3.ogg",
+        "tilesheet": "crafting_weaponsmith3"
+      }
+    ],
     "description": "A única coisa melhor do que passar o dia inteiro perto de uma forja escaldante montando armaduras é ficar no mesmo lugar forjando armas. Seja uma espada afiada, uma adaga pontiaguda, um machado poderoso ou um martelo enorme para compensar algo, um armeiro lhe conseguirá o melhor material.\n\nVocê pode treinar esta habilidade criando, melhorando ou recuperando armas.",
     "exp_sources": [
       {

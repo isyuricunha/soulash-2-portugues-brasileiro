@@ -1,0 +1,28 @@
+{
+  "animation": "48",
+  "cast_time": 0.6000000238418579,
+  "cooldown": 5.0,
+  "cost": {
+    "health": 0,
+    "stamina": 4
+  },
+  "description": "Julgue um inimigo invocando o poder de um deus. O ataque causa ::damage de dano ::damage_type.",
+  "duration": 0.0,
+  "effects": {
+    "damage": [
+      15,
+      20
+    ],
+    "damage_type": "holy",
+    "damage_weapon": 0.8
+  },
+  "id": "core_2_Judgement",
+  "image": 143,
+  "name": "Julgamento",
+  "range": 1,
+  "slots": {
+    "offensive": 2,
+    "utility": 1
+  },
+  "target": "health"
+}

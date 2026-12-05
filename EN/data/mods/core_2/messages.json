@@ -11722,6 +11722,146 @@
             ],
             "format": "Away",
             "id": 1159
+        },
+        {
+            "color": [
+                188,
+                54,
+                54,
+                255
+            ],
+            "format": "You cannot buy a plot in ruins.",
+            "id": 1160
+        },
+        {
+            "color": [
+                130,
+                163,
+                175,
+                255
+            ],
+            "format": "You know this person.",
+            "id": 1161
+        },
+        {
+            "color": [
+                83,
+                79,
+                93,
+                255
+            ],
+            "format": "Sort by most skilled",
+            "id": 1162
+        },
+        {
+            "color": [
+                83,
+                79,
+                93,
+                255
+            ],
+            "format": "To toggle this effect, press ::key",
+            "id": 1163
+        },
+        {
+            "color": [
+                83,
+                79,
+                93,
+                255
+            ],
+            "format": "right mouse button",
+            "id": 1164
+        },
+        {
+            "color": [
+                83,
+                79,
+                93,
+                255
+            ],
+            "format": "Y",
+            "id": 1165
+        },
+        {
+            "color": [
+                232,
+                192,
+                104,
+                255
+            ],
+            "format": "Artifact Baseline: {}",
+            "id": 1166
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "{} became a famous artifact after it was used to slay {}.",
+            "id": 1167
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "{} became a famous artifact after {} returned from an impossible location.",
+            "id": 1168
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "{} became a famous artifact after it was used to slay {}, and their bastion fell.",
+            "id": 1169
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "{} became a famous artifact when {} reached the height of their craft.",
+            "id": 1170
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "This item is currently lost in the world.",
+            "id": 1171
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "The owner of {} died, and the artifact's whereabouts are unknown.",
+            "id": 1172
+        },
+        {
+            "color": [
+                200,
+                200,
+                200,
+                255
+            ],
+            "format": "{} stole {} from {}.",
+            "id": 1173
         }
     ],
     "statistics": [
@@ -12494,7 +12634,8 @@
         "Circle",
         "Sides",
         "Square",
-        "Ring"
+        "Ring",
+        "Ring Square"
     ],
     "year_part": [
         "Spring",
@@ -14055,7 +14196,7 @@
         },
         {
             "id": 25,
-            "format": "::name was found by ::related_entity."
+            "format": "::related_entity becomes the new owner of ::name."
         },
         {
             "id": 26,
@@ -14112,6 +14253,10 @@
         {
             "id": 43,
             "format": "::name's marriage to ::related_entity ended."
+        },
+        {
+            "id": 44,
+            "format": "::name became a legend in the hands of ::related_entity."
         }
     ],
     "genders": [
@@ -14975,6 +15120,26 @@
             "id": 152,
             "name": "Training Cost",
             "description": "Potential training gold cost is multiplied by ::value."
+        },
+        {
+            "id": 153,
+            "name": "Ability Applies to Party",
+            "description": "::value also affects every member of your party."
+        },
+        {
+            "id": 154,
+            "name": "Damage Type Percent",
+            "description": "Increase ::value damage by ::secondary_value%."
+        },
+        {
+            "id": 155,
+            "name": "Moral Inversion",
+            "description": "Settlements that are aggressive toward you by default treat you as neutral, and neutral ones treat you as aggressive."
+        },
+        {
+            "id": 156,
+            "name": "Ageless",
+            "description": "Old age does not reduce strength, endurance, or dexterity, and does not reduce fertility."
         }
     ],
     "resource_types": [

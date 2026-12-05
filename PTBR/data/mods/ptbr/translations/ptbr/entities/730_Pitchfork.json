@@ -52,9 +52,10 @@
     76
   ],
   "name": "Forquilha",
-  "value": 1800,
+  "value": 700,
   "weapon": {
-    "attack_speed": 1.2000000476837158,
+    "attack_animation": "106",
+    "attack_speed": 1.0,
     "critical_hit": 0.0,
     "damage": [
       {

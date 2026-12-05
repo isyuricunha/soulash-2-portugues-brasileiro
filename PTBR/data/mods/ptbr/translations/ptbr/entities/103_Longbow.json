@@ -11,6 +11,8 @@
     "weight"
   ],
   "craftable": {
+    "backgrounds": [],
+    "biomes": [],
     "magic_slots": 3,
     "resource_types": [
       {
@@ -22,7 +24,6 @@
         "id": 4
       }
     ],
-    "resources": null,
     "time": 90,
     "tools": [
       14
@@ -54,10 +55,11 @@
     67
   ],
   "name": "Arco Longo",
-  "value": 4200,
+  "value": 6000,
   "weapon": {
     "attack_animation": "5",
-    "attack_speed": 1.2000000476837158,
+    "attack_speed": 1.0,
+    "critical_hit": 0.0,
     "damage": [
       {
         "dmg_max": 11,

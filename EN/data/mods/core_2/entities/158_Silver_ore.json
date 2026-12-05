@@ -10,7 +10,7 @@
 		"value",
 		"weight"
 	],
-	"description": "Weirdly long and slightly warm to the touch.",
+	"description": "Silver is very desirable and is perfect for killing werebeasts.",
 	"glyph": {
 		"frames": [
 			{
@@ -20,28 +20,28 @@
 					255
 				],
 				"delay": 0,
-				"index": 2990
+				"index": 241
 			}
 		],
 		"random_frame_start": false
 	},
-	"id": "core_2_Ogrs_Tongue",
+	"id": "158",
 	"item": {
-		"image": 1374,
+		"image": 57,
 		"type": 16
 	},
 	"minimap_pixel": [
-		217,
-		144,
-		88
+		190,
+		171,
+		163
 	],
-	"name": "Ogr's Tongue",
+	"name": "Silver Ore",
 	"resource": {
 		"affix": "",
 		"magic_ingredient": 0,
-		"quality": 3,
-		"type": 12
+		"quality": 1,
+		"type": 13
 	},
-	"value": 800,
+	"value": 2000,
 	"weight": 0.10000000149011612
 }

@@ -2140,5 +2140,83 @@
                 "secondary_value": 0.1
             }
         ]
+    },
+    {
+        "id": "core_2_quick_step_party",
+        "name": "Shared Sprint",
+        "image": 218,
+        "effects": [
+            {
+                "effect": "ability_applies_to_party",
+                "value": "5"
+            }
+        ]
+    },
+    {
+        "id": "core_2_permafrost",
+        "name": "Permafrost",
+        "image": 217,
+        "effects": [
+            {
+                "effect": "damage_type_percent",
+                "value": "frost",
+                "secondary_value": 0.2
+            }
+        ]
+    },
+    {
+        "id": "core_2_prolonged_vanish",
+        "name": "Ring of Invisibility",
+        "image": 219,
+        "effects": [
+            {
+                "effect": "ability_extend_duration",
+                "value": "46",
+                "secondary_value": 3.0
+            }
+        ]
+    },
+    {
+        "id": "core_2_divine_prayer",
+        "name": "Divine Prayer",
+        "image": 220,
+        "effects": [
+            {
+                "effect": "damage_type_percent",
+                "value": "holy",
+                "secondary_value": 0.2
+            }
+        ]
+    },
+    {
+        "id": "core_2_corrupter_companions",
+        "name": "Beloved Leader",
+        "image": 69,
+        "effects": [
+            {
+                "effect": "companion",
+                "value": 2
+            }
+        ]
+    },
+    {
+        "id": "core_2_moral_inversion",
+        "name": "Moral Inversion",
+        "image": 221,
+        "effects": [
+            {
+                "effect": "moral_inversion"
+            }
+        ]
+    },
+    {
+        "id": "core_2_ageless",
+        "name": "Ageless",
+        "image": 222,
+        "effects": [
+            {
+                "effect": "ignore_old_age"
+            }
+        ]
     }
 ]

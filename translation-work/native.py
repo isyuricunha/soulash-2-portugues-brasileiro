@@ -13,7 +13,7 @@ class Invalid(ValueError):
 
 DEPLOY = 'data/mods/ptbr'
 SOURCE = 'data/mods/core_2'
-EXTRACTION_REVISION = 'soulash-json-v4-native-metadata-and-sentinels'
+EXTRACTION_REVISION = 'soulash-json-v5-artifacts'
 HANDLER = SoulashFormatHandler()
 
 def encoded(obj):
@@ -110,6 +110,9 @@ def rebuild(files, rows, version, *, require_review=True):
                     data.pop('feminine_form',None)
                     data.pop('neuter_form',None)
                     if r['gender']=='feminine':data['feminine_form']=True
+        if name=='artifacts.json':
+            data={'artifacts':[{key:artifact[key] for key in ('id','name','description') if key in artifact}
+                               for artifact in data['artifacts']]}
         raw_output=encoded(data)
         if json.loads(raw_output)!=data:raise Invalid('Native round-trip mismatch: '+name)
         outputs[DEPLOY+'/translations/ptbr/'+name]=raw_output

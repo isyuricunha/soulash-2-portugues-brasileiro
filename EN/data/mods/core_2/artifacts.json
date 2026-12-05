@@ -1,0 +1,117 @@
+{
+  "trigger_chances": {
+    "impossible_raid_win": 0.25,
+    "battle_leader_kill": 0.05,
+    "settlement_leader_collapse": 1.0,
+    "npc_crafter_capstone_50": 0.33
+  },
+  "artifacts": [
+    {
+      "id": "core_2_divine_axe",
+      "name": "The Divine Axe",
+      "description": "An axe that turned holy in a moment the world still argues about.",
+      "item_type": "weapon",
+      "weapon_type": "axe",
+      "item": { "image": 422 },
+      "weapon": {
+        "damage": [
+          { "dmg_min": 10, "dmg_max": 15, "dmg_type": "holy" }
+        ]
+      },
+      "usable": { "ability_id": "core_2_Judgement" }
+    },
+    {
+      "id": "core_2_corrupter",
+      "name": "The Corrupter",
+      "description": "I offer you this world, if you fall on your knees and worship me.",
+      "item_type": "weapon",
+      "weapon_type": "spear",
+      "item": { "image": 332 },
+      "weapon": {
+        "damage": [
+          { "dmg_min": 10, "dmg_max": 15, "dmg_type": "death" }
+        ]
+      },
+      "usable": { "passive": "core_2_corrupter_companions" }
+    },
+    {
+      "id": "core_2_girdle_of_giants",
+      "name": "Girdle of Giants",
+      "description": "Item requirement: Big belly.",
+      "item_type": "belt",
+      "item": { "image": 340 },
+      "statistics": { "strength": 6 },
+      "extra_weight": 300.0,
+      "container": { "capacity": 30, "type": 2 }
+    },
+    {
+      "id": "core_2_archbishops_sin",
+      "name": "Archbishop's Sin",
+      "description": "The archbishop had to pay for his sins, but he could never afford it.",
+      "item_type": "torso_cloth",
+      "item": { "image": 424 },
+      "statistics": { "willpower": 6, "magic_power": 4 },
+      "usable": { "ability_id": "125" }
+    },
+    {
+      "id": "core_2_ice_age",
+      "name": "Ice Age",
+      "description": "Frozen, preserved, dead.",
+      "item_type": "gloves",
+      "item": { "image": 342 },
+      "armor": { "frost": 20 },
+      "usable": { "passive": "core_2_permafrost" }
+    },
+    {
+      "id": "core_2_boots_of_haste",
+      "name": "Boots of Haste",
+      "description": "There are no speed limits on the path to victory.",
+      "item_type": "boots",
+      "item": { "image": 347 },
+      "statistics": { "dexterity": 6 },
+      "usable": { "ability_id": "5", "passive": "core_2_quick_step_party" }
+    },
+    {
+      "id": "core_2_boots_of_passion",
+      "name": "Boots of Passion",
+      "description": "Wake up in these boots every day if you need a reason to live.",
+      "item_type": "boots",
+      "item": { "image": 429 },
+      "statistics": { "dexterity": 6 },
+      "usable": { "passive": "core_2_ageless" }
+    },
+    {
+      "id": "core_2_ring_of_invisibility",
+      "name": "Ring of Invisibility",
+      "description": "Now you see me, now you don't.",
+      "item_type": "ring",
+      "item": { "image": 345 },
+      "usable": { "passive": "core_2_prolonged_vanish" }
+    },
+    {
+      "id": "core_2_ring_of_regeneration",
+      "name": "Ring of Regeneration",
+      "description": "A ring of limited immortality.",
+      "item_type": "ring",
+      "item": { "image": 352 },
+      "statistics": { "health_regen_tick": 0.33 }
+    },
+    {
+      "id": "core_2_necklace_of_prayer",
+      "name": "Necklace of Prayer",
+      "description": "Forgive me, my god, for I am about to sin.",
+      "item_type": "amulet",
+      "item": { "image": 346 },
+      "statistics": { "willpower": 6 },
+      "usable": { "passive": "core_2_divine_prayer" }
+    },
+    {
+      "id": "core_2_talisman_of_pure_evil",
+      "name": "Talisman of Pure Evil",
+      "description": "Evil is at the other side of hatred. Beings that follow a self-imposed code of conduct and proclaim themselves as paragons of good hate the ones who break it.",
+      "item_type": "amulet",
+      "item": { "image": 351 },
+      "usable": { "passive": "core_2_moral_inversion" }
+    }
+  ]
+}

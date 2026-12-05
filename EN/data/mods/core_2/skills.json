@@ -69,6 +69,10 @@
         ],
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29
+        ],
+        "crafting_animations": [
+            { "tilesheet": "crafting_baking", "frame_ms": 100, "sound": "assets/sfx/crafting/baking.ogg"},
+            { "tilesheet": "crafting_cooking", "frame_ms": 100, "sound": "assets/sfx/crafting/cooking.ogg" }
         ]
     },
      {
@@ -98,7 +102,11 @@
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
         "start_level": 1,
-        "difficulty": 2
+        "difficulty": 2,
+        "crafting_animations": [
+            { "tilesheet": "crafting_alchemy", "frame_ms": 120, "sound": "assets/sfx/crafting/alchemy.ogg" },
+            { "tilesheet": "crafting_alchemy2", "frame_ms": 100, "sound": "assets/sfx/crafting/alchemy2.ogg" }
+        ]
     },
     {
         "id": "core_2_armorsmith",
@@ -125,7 +133,11 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_armorsmith", "frame_ms": 100, "sound": "assets/sfx/crafting/armorsmith.ogg" },
+            { "tilesheet": "crafting_armorsmith2", "frame_ms": 100, "sound": "assets/sfx/crafting/armorsmith2.ogg"  }
+        ]
     },
     {
         "id": "core_2_athletics",
@@ -259,7 +271,12 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_carpentry", "frame_ms": 100, "sound": "assets/sfx/crafting/carpentry.ogg"  },
+            { "tilesheet": "crafting_carpentry2", "frame_ms": 100, "sound": "assets/sfx/crafting/carpentry2.ogg"  },
+            { "tilesheet": "crafting_carpentry3", "frame_ms": 70, "sound": "assets/sfx/crafting/carpentry3.ogg"  }
+        ]
     },
     {
         "id": "core_2_construction",
@@ -282,6 +299,10 @@
         ],
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
+        ],
+        "crafting_animations": [
+            { "tilesheet": "crafting_construction", "frame_ms": 100, "sound": "assets/sfx/crafting/construction.ogg"  },
+            { "tilesheet": "crafting_construction3", "frame_ms": 150, "sound": "assets/sfx/crafting/construction3.ogg"  }
         ]
     },
     {
@@ -389,7 +410,12 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_imbuing", "frame_ms": 100, "sound": "assets/sfx/crafting/imbuing.ogg" },
+            { "tilesheet": "crafting_imbuing2", "frame_ms": 60, "sound": "assets/sfx/crafting/imbuing2.ogg" },
+            { "tilesheet": "crafting_imbuing3", "frame_ms": 50, "sound": "assets/sfx/crafting/imbuing3.ogg" }
+        ]
     },
     {
         "id": "core_2_leadership",
@@ -441,7 +467,11 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_leatherworking", "frame_ms": 100, "sound": "assets/sfx/crafting/tailoring.ogg"  },
+            { "tilesheet": "crafting_leatherworking2", "frame_ms": 100, "sound": "assets/sfx/crafting/leatherworking2.ogg"  }
+        ]
     },
     {
         "id": "core_2_mace_fighting",
@@ -637,7 +667,11 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_tailoring", "frame_ms": 100, "sound": "assets/sfx/crafting/tailoring.ogg" },
+            { "tilesheet": "crafting_tailoring2", "frame_ms": 100, "sound": "assets/sfx/crafting/tailoring2.ogg" }
+        ]
     },
     {
         "id": "core_2_thievery",
@@ -706,6 +740,11 @@
         "stat_points": [
             2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49
         ],
-        "start_level": 1
+        "start_level": 1,
+        "crafting_animations": [
+            { "tilesheet": "crafting_weaponsmith", "frame_ms": 70, "sound": "assets/sfx/crafting/weaponsmith.ogg"  },
+            { "tilesheet": "crafting_weaponsmith2", "frame_ms": 100, "sound": "assets/sfx/crafting/weaponsmith2.ogg"  },
+            { "tilesheet": "crafting_weaponsmith3", "frame_ms": 100, "sound": "assets/sfx/crafting/weaponsmith3.ogg"  }
+        ]
     }
 ]

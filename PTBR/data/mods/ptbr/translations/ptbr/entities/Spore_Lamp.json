@@ -62,8 +62,9 @@
     42
   ],
   "name": "Lâmpada de Esporos",
-  "value": 1000,
+  "value": 3000,
   "weapon": {
+    "attack_animation": "106",
     "attack_speed": 1.0,
     "critical_hit": 0.0,
     "damage": [

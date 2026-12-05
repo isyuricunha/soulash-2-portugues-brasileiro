@@ -41,7 +41,8 @@
 	"description": "Delicious, breaded meat will clear your head of any worry.",
 	"food": {
 		"nutrition": 90,
-		"on_eat": "core_2_Cutlet_of_Clarity"
+		"on_eat": "core_2_Cutlet_of_Clarity",
+		"raw": false
 	},
 	"glyph": {
 		"frames": [
@@ -68,6 +69,6 @@
 		54
 	],
 	"name": "Cutlet of Clarity",
-	"value": 1000,
+	"value": 2000,
 	"weight": 0.10000000149011612
 }

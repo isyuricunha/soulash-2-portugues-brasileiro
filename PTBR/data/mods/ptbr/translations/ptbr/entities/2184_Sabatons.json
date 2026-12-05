@@ -8,7 +8,8 @@
     "holy": 0,
     "parry": 0,
     "physical": 1,
-    "poison": 0
+    "poison": 0,
+    "thorns": 0
   },
   "components": [
     "armor",
@@ -22,6 +23,8 @@
     "weight"
   ],
   "craftable": {
+    "backgrounds": [],
+    "biomes": [],
     "magic_slots": 2,
     "resource_types": [
       {
@@ -29,7 +32,6 @@
         "id": 1
       }
     ],
-    "resources": null,
     "time": 40,
     "tools": [
       1
@@ -61,6 +63,6 @@
     68
   ],
   "name": "Escarpes",
-  "value": 800,
+  "value": 1000,
   "weight": 2.0
 }

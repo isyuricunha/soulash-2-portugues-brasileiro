@@ -31,6 +31,7 @@ from protection import (
 SOURCE_SCHEMA_REVISION = "soulash-source-v2"
 INCLUDED_DIRECTORIES = {"abilities", "buildings", "entities", "events", "milestones", "npc"}
 INCLUDED_ROOT_FILES = {
+    "artifacts.json",
     "ability_amplifiers.json",
     "ability_stackers.json",
     "building_groups.json",

@@ -56,9 +56,10 @@
     22
   ],
   "name": "Lança Dentada",
-  "value": 15000,
+  "value": 7000,
   "weapon": {
-    "attack_speed": 1.2,
+    "attack_animation": "5",
+    "attack_speed": 1.0,
     "critical_hit": 0.0,
     "damage": [
       {

@@ -10,7 +10,7 @@
     },
     "translation-work/extractor.py": {
       "mode": "git-lf",
-      "sha256": "7e457464d1f5eda560a8b5e07edcee5fea2990a43130ae4344262d1e869088d8"
+      "sha256": "40cac91ee8eaa73a7c2d070fa84e74e524c2f7fc501597c89d4209637c74ce57"
     },
     "translation-work/legacy-releases.json": {
       "mode": "git-lf",
@@ -22,7 +22,7 @@
     },
     "translation-work/native.py": {
       "mode": "git-lf",
-      "sha256": "08ddca381149d2820d276a689a5d156ad4cf998bbce6838398764d2072a90c68"
+      "sha256": "b113efd3b994f96605b361897b9fb026860d5a977faf39400f9229e384b35b64"
     },
     "translation-work/preview.py": {
       "mode": "git-lf",
@@ -42,7 +42,7 @@
     },
     "translation-work/storage.py": {
       "mode": "git-lf",
-      "sha256": "abd9d4bebe4a61a1f6588241ec513791e512f603250776ac9f6abec1042830c0"
+      "sha256": "cbf9668d186edc5d9565c283dc299fc3030e7a3412921d116fd649beefc16766"
     },
     "translation-work/toolkit.py": {
       "mode": "git-lf",

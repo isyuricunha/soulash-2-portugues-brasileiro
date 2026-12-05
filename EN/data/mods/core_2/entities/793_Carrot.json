@@ -1,6 +1,5 @@
 {
 	"components": [
-		"craftable",
 		"food",
 		"glyph",
 		"item",
@@ -11,19 +10,6 @@
 		"value",
 		"weight"
 	],
-	"craftable": {
-		"backgrounds": [],
-		"biomes": [],
-		"magic_slots": 0,
-		"resources": [
-			{
-				"amount": 4,
-				"id": "3052"
-			}
-		],
-		"time": 10,
-		"tools": []
-	},
 	"description": "A carrot so fresh that it's still covered in dirt.",
 	"food": {
 		"nutrition": 15,

@@ -1,6 +1,7 @@
 """Bounded copy-on-write transactions and conservative rollback/recovery."""
 from __future__ import annotations
 
+import collections
 import contextlib
 import contextvars
 import hashlib
@@ -90,6 +91,25 @@ def safe(root, rel):
 
 def digest(path):
     return sha(path.read_bytes()) if path.is_file() else None
+
+
+def _case_aliases(paths):
+    if os.name != "nt":
+        return set()
+    paths = set(paths)
+    counts = collections.Counter(path.casefold() for path in paths)
+    return {path for path in paths if counts[path.casefold()] > 1}
+
+
+def _transaction_bytes(path, exact):
+    if not path.is_file() or (exact and path.resolve().name != path.name):
+        return None
+    return path.read_bytes()
+
+
+def _transaction_digest(path, exact):
+    raw = _transaction_bytes(path, exact)
+    return sha(raw) if raw is not None else None
 
 
 def durable(path, data):
@@ -250,14 +270,16 @@ class Store:
         self.clean_state()
         self.gc(dry=False)
         expected = expected or {}
+        aliases = _case_aliases(changes)
         for rel, fingerprint in expected.items():
-            if digest(safe(self.root, rel)) != fingerprint:
+            if _transaction_digest(safe(self.root, rel), rel in aliases) != fingerprint:
                 raise Invalid(f"CONCURRENT_EDIT: {rel}")
         changed = {}
         before = {}
-        for rel, value in changes.items():
+        # Remove the old spelling before creating its replacement on Windows.
+        for rel, value in sorted(changes.items(), key=lambda item: not (item[0] in aliases and item[1] is None)):
             path = safe(self.root, rel)
-            raw = path.read_bytes() if path.is_file() else None
+            raw = _transaction_bytes(path, rel in aliases)
             if raw != value:
                 changed[rel], before[rel] = value, raw
         if not changed:
@@ -301,7 +323,7 @@ class Store:
                 tick = _report_progress(operation, "staging", i+1, total, tick)
         durable(folder/"ready", b"all backups and staged writes durable\n")
         for rel, fingerprint in expected.items():
-            if digest(safe(self.root, rel)) != fingerprint:
+            if _transaction_digest(safe(self.root, rel), rel in aliases) != fingerprint:
                 # No live files changed. Complete this cancelled receipt as a
                 # protected recoverable no-op, preserving the editor's changes.
                 durable(folder/"cancelled", b"concurrent edit\n")
@@ -311,7 +333,7 @@ class Store:
         with _bulk_write(bulk):
             for i, item in enumerate(receipt["files"]):
                 path = safe(self.root, item["path"])
-                if digest(path) != item["before"]:
+                if _transaction_digest(path, item["path"] in aliases) != item["before"]:
                     raise Invalid(f"CONCURRENT_EDIT: {item['path']}; recover required")
                 if item["after"] is None:
                     path.unlink(missing_ok=True)
@@ -323,7 +345,7 @@ class Store:
                     raise Invalid("SIMULATED_CRASH: promotion interrupted")
         tick = time.monotonic()
         for i, f in enumerate(receipt["files"]):
-            if digest(safe(self.root, f["path"])) != f["after"]:
+            if _transaction_digest(safe(self.root, f["path"]), f["path"] in aliases) != f["after"]:
                 raise Invalid("Verification failed after promotion; recover required")
             tick = _report_progress(operation, "verifying", i+1, total, tick)
         durable(folder/"complete", b"verified\n")
@@ -339,7 +361,8 @@ class Store:
             if complete:
                 continue
             if not (folder/"ready").exists():
-                if any(digest(safe(self.root, f["path"])) != f["before"] for f in receipt["files"]):
+                aliases = _case_aliases(f["path"] for f in receipt["files"])
+                if any(_transaction_digest(safe(self.root, f["path"]), f["path"] in aliases) != f["before"] for f in receipt["files"]):
                     raise Invalid("Unexpected live edit during incomplete staging; preserving journal")
                 shutil.rmtree(folder)  # no promotion was ever authorized
                 done.append(folder.name)
@@ -352,9 +375,10 @@ class Store:
         return done
 
     def _restore(self, folder, receipt):
+        aliases = _case_aliases(item["path"] for item in receipt["files"])
         # Prevalidate every live member before touching any, including deletions.
         for item in receipt["files"]:
-            if digest(safe(self.root, item["path"])) not in {item["before"], item["after"]}:
+            if _transaction_digest(safe(self.root, item["path"]), item["path"] in aliases) not in {item["before"], item["after"]}:
                 raise Invalid(f"CONCURRENT_EDIT: cannot restore {item['path']}; preserve external edits")
         total = len(receipt["files"])
         tick = time.monotonic()
@@ -362,8 +386,9 @@ class Store:
             for i, item in enumerate(reversed(receipt["files"])):
                 path = safe(self.root, item["path"])
                 if item["before"] is None:
-                    path.unlink(missing_ok=True)
-                    _prune_empty_parents(path, self.root)
+                    if _transaction_bytes(path, item["path"] in aliases) is not None:
+                        path.unlink()
+                        _prune_empty_parents(path, self.root)
                 else:
                     durable(path, (folder/item["slot"]).read_bytes())
                 tick = _report_progress("recover", "restoring", i+1, total, tick)

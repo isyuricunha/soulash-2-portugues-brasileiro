@@ -42,7 +42,8 @@
   "feminine_form": true,
   "food": {
     "nutrition": 90,
-    "on_eat": "core_2_Cutlet_of_Clarity"
+    "on_eat": "core_2_Cutlet_of_Clarity",
+    "raw": false
   },
   "glyph": {
     "frames": [
@@ -69,6 +70,6 @@
     54
   ],
   "name": "Costeleta de Clareza",
-  "value": 1000,
+  "value": 2000,
   "weight": 0.10000000149011612
 }

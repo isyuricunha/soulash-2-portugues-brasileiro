@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "description": "Um machado que se tornou sagrado num momento que até hoje divide opiniões.",
+      "id": "core_2_divine_axe",
+      "name": "O Machado Divino"
+    },
+    {
+      "description": "Eu lhe ofereço este mundo, se você se ajoelhar e me adorar.",
+      "id": "core_2_corrupter",
+      "name": "O Corruptor"
+    },
+    {
+      "description": "Requisito para equipar: barriga grande.",
+      "id": "core_2_girdle_of_giants",
+      "name": "Cinturão dos Gigantes"
+    },
+    {
+      "description": "O arcebispo teve de pagar pelos seus pecados, mas jamais pôde arcar com o preço.",
+      "id": "core_2_archbishops_sin",
+      "name": "Pecado do Arcebispo"
+    },
+    {
+      "description": "Congelado, preservado, morto.",
+      "id": "core_2_ice_age",
+      "name": "Era do Gelo"
+    },
+    {
+      "description": "No caminho para a vitória, não há limite de velocidade.",
+      "id": "core_2_boots_of_haste",
+      "name": "Botas da Pressa"
+    },
+    {
+      "description": "Se precisar de uma razão para viver, acorde com estas botas nos pés todos os dias.",
+      "id": "core_2_boots_of_passion",
+      "name": "Botas da Paixão"
+    },
+    {
+      "description": "Agora você me vê, agora não vê mais.",
+      "id": "core_2_ring_of_invisibility",
+      "name": "Anel de Invisibilidade"
+    },
+    {
+      "description": "Um anel de imortalidade limitada.",
+      "id": "core_2_ring_of_regeneration",
+      "name": "Anel de Regeneração"
+    },
+    {
+      "description": "Perdoe-me, meu deus, pois estou prestes a pecar.",
+      "id": "core_2_necklace_of_prayer",
+      "name": "Colar da Prece"
+    },
+    {
+      "description": "O mal está do outro lado do ódio. Aqueles que seguem um código de conduta que impuseram a si mesmos e se proclamam exemplos de virtude odeiam quem o viola.",
+      "id": "core_2_talisman_of_pure_evil",
+      "name": "Talismã da Maldade Pura"
+    }
+  ]
+}

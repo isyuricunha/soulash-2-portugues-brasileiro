@@ -12,6 +12,8 @@
 		"weight"
 	],
 	"craftable": {
+		"backgrounds": [],
+		"biomes": [],
 		"magic_slots": 0,
 		"resources": [
 			{
@@ -56,6 +58,6 @@
 		"ability": "52",
 		"recipe": ""
 	},
-	"value": 500,
+	"value": 800,
 	"weight": 0.10000000149011612
 }

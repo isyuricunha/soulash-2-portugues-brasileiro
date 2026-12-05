@@ -54,7 +54,7 @@
   "minimap_pixel": [
     171,
     102,
-    57
+    72
   ],
   "name": "Foice da Morte",
   "tool": [
@@ -63,8 +63,9 @@
       "quality": 50
     }
   ],
-  "value": 1800,
+  "value": 800,
   "weapon": {
+    "attack_animation": "106",
     "attack_speed": 1.0,
     "critical_hit": 0.0,
     "damage": [

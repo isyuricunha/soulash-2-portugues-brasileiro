@@ -7,6 +7,7 @@
     "position_2d",
     "stackable",
     "value",
+    "weapon",
     "weight"
   ],
   "description": "Pequenas fezes fedorentas de rato.",
@@ -28,7 +29,7 @@
   "id": "core_2_Rat_Droppings",
   "item": {
     "image": 1522,
-    "type": 24
+    "type": 13
   },
   "minimap_pixel": [
     237,
@@ -37,5 +38,22 @@
   ],
   "name": "Fezes de Rato",
   "value": 100,
+  "weapon": {
+    "attack_animation": "1",
+    "attack_speed": 0.800000011920929,
+    "critical_hit": 0.0,
+    "damage": [
+      {
+        "dmg_max": 1,
+        "dmg_min": 1,
+        "dmg_type": "physical"
+      }
+    ],
+    "hands": 1,
+    "hit_bonus": 0,
+    "parry_bonus": 0,
+    "range": 6,
+    "type": 11
+  },
   "weight": 0.10000000149011612
 }

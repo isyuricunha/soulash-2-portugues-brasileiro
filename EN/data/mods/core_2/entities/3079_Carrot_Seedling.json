@@ -56,7 +56,7 @@
 	"random_resource": {
 		"delay_spawn": true,
 		"entity": [
-			"793"
+			"core_2_Carrot_Patch"
 		],
 		"max_amount": 1,
 		"max_distance": 0,

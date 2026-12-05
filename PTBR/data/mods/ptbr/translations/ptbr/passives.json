@@ -2144,5 +2144,83 @@
     "id": "core_2_efficient_scavenger",
     "image": 74,
     "name": "Sucateiro Eficiente"
+  },
+  {
+    "effects": [
+      {
+        "effect": "ability_applies_to_party",
+        "value": "5"
+      }
+    ],
+    "id": "core_2_quick_step_party",
+    "image": 218,
+    "name": "Corrida em Grupo"
+  },
+  {
+    "effects": [
+      {
+        "effect": "damage_type_percent",
+        "secondary_value": 0.2,
+        "value": "frost"
+      }
+    ],
+    "id": "core_2_permafrost",
+    "image": 217,
+    "name": "Solo Congelado"
+  },
+  {
+    "effects": [
+      {
+        "effect": "ability_extend_duration",
+        "secondary_value": 3.0,
+        "value": "46"
+      }
+    ],
+    "id": "core_2_prolonged_vanish",
+    "image": 219,
+    "name": "Anel de Invisibilidade"
+  },
+  {
+    "effects": [
+      {
+        "effect": "damage_type_percent",
+        "secondary_value": 0.2,
+        "value": "holy"
+      }
+    ],
+    "id": "core_2_divine_prayer",
+    "image": 220,
+    "name": "Prece Divina"
+  },
+  {
+    "effects": [
+      {
+        "effect": "companion",
+        "value": 2
+      }
+    ],
+    "id": "core_2_corrupter_companions",
+    "image": 69,
+    "name": "Liderança Querida"
+  },
+  {
+    "effects": [
+      {
+        "effect": "moral_inversion"
+      }
+    ],
+    "id": "core_2_moral_inversion",
+    "image": 221,
+    "name": "Inversão Moral"
+  },
+  {
+    "effects": [
+      {
+        "effect": "ignore_old_age"
+      }
+    ],
+    "id": "core_2_ageless",
+    "image": 222,
+    "name": "Imune ao Envelhecimento"
   }
 ]
