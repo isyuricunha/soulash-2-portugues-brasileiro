@@ -93,7 +93,9 @@ Se quiser apoiar voluntariamente a manutenção dos projetos, a chave Pix é **`
 - **Desenvolvimento e publicação de Soulash 2:** [Artur Smiarowski](https://store.steampowered.com/app/2399160/Soulash_2/).
 - **Arte de apresentação:** material oficial do jogo, disponibilizado pela Steam; direitos dos respectivos titulares.
 
-O conteúdo original de tradução e documentação sobre o qual o projeto detém direitos segue a [CC BY-NC-SA 4.0](./LICENSE): atribua os créditos e indique alterações (**BY**), use de forma não comercial (**NC**) e compartilhe adaptações sob a mesma licença ou uma compatível autorizada (**SA**). [Conheça a licença](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+**Código e ferramentas:** [GNU AGPL v3.0](LICENSE).
+
+O conteúdo original de tradução e documentação sobre o qual o projeto detém direitos segue a [CC BY-NC-SA 4.0](./LICENSE-CONTENT): atribua os créditos e indique alterações (**BY**), use de forma não comercial (**NC**) e compartilhe adaptações sob a mesma licença ou uma compatível autorizada (**SA**). [Conheça a licença](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Existe uma [permissão adicional para integração oficial e comercial](./GAME-DEVELOPER-PERMISSION.md) pelo desenvolvedor e publicador do jogo, sem royalties e com créditos, limitada aos direitos autorizados. As condições de participação e autorização voluntária estão em [CONTRIBUTING.md](./CONTRIBUTING.md).
 

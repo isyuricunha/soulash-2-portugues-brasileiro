@@ -3,10 +3,10 @@ from pathlib import Path
 class Documents(unittest.TestCase):
  def test_public_contract(self):
   root=Path(__file__).resolve().parents[2];text=(root/'README.md').read_text(encoding='utf-8')
-  for needle in ['header.jpg','/releases','PTBR.zip','data/mods/ptbr','uFEwSMwUYb','pix@yuricunha.com','CONTRIBUTING.md','GAME-DEVELOPER-PERMISSION.md','./LICENSE']:self.assertIn(needle,text)
+  for needle in ['header.jpg','/releases','PTBR.zip','data/mods/ptbr','uFEwSMwUYb','pix@yuricunha.com','CONTRIBUTING.md','GAME-DEVELOPER-PERMISSION.md','./LICENSE-CONTENT']:self.assertIn(needle,text)
   for needle in ['100%','Ella','Sayuri','Codex','ChatGPT','JSONL','batch-']:self.assertNotIn(needle,text)
   self.assertLessEqual(text.count('img.shields.io'),5)
-  legal=(root/'LICENSE').read_text(encoding='utf-8');self.assertGreater(len(legal),18000);self.assertIn('Attribution-NonCommercial-ShareAlike 4.0 International',legal)
+  legal=(root/'LICENSE-CONTENT').read_text(encoding='utf-8');self.assertGreater(len(legal),18000);self.assertIn('Attribution-NonCommercial-ShareAlike 4.0 International',legal)
  def test_no_persona_in_authored_docs(self):
   root=Path(__file__).resolve().parents[1]
   for p in list((root/'docs').glob('*.md'))+[root/'README.md']:

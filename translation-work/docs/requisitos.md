@@ -10,7 +10,7 @@
 | Armazenamento | test_contract.py, test_storage_guards.py, reports/scale-apply.txt | Retenção, recuperação, rollback e escala aprovados |
 | Git e ARM64 | test_portability.py, test_doctor.py | Windows aprovado; execução ARM64 pendente do preflight |
 | Releases | test_release_client.py, test_publishing.py, reports/publishing.txt | HTTP simulado e versões antigas aprovados |
-| Licença/consentimento | LICENSE, permissões, test_consent.py | Texto integral e autorização explícita implementados |
+| Licença/consentimento | LICENSE-CONTENT, permissões, test_consent.py | Texto integral e autorização explícita implementados |
 | README | test_documents.py, reports/readme-links.json | Conteúdo conferido; render visual não realizado |
 | Briefing e entrega | docs/briefing-do-jogo.md, fluxo e formato | Escritos com fontes e limites |
 
